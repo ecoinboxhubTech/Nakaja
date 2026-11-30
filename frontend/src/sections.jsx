@@ -39,7 +39,7 @@ export function Hero({ onSupport }) {
             NAKAJAH Care Foundation creates safe and nurturing spaces where children, women and young people are heard, protected, mentored and supported to grow.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.25, duration: 0.8 }} className="flex flex-col gap-3 sm:flex-row">
-            <Tap href="#contact" className="btn btn-pink !py-4">Partner with us <Icon n="arrow_forward" c="!text-[20px]" /></Tap>
+            <Tap href="/contact" className="btn btn-pink !py-4">Partner with us <Icon n="arrow_forward" c="!text-[20px]" /></Tap>
             <Tap as="button" onClick={onSupport} className="btn btn-soft !py-4"><Icon n="support_agent" c="!text-[20px] text-brand-500" />Get support</Tap>
           </motion.div>
           <motion.dl initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.5 }} className="mt-2 grid max-w-lg grid-cols-3 gap-4 border-t border-ink-200 pt-6">
@@ -91,7 +91,7 @@ export function Programs() {
       <div className="wrap">
         <Reveal className="mb-12 grid items-end gap-6 lg:grid-cols-12">
           <div className="lg:col-span-8"><span className="eyebrow">What we do</span>
-            <h2 className="h2 mt-3 lg:!text-6xl">Spaces where young people can actually <span className="grad">breathe, grow and belong.</span></h2></div>
+            <h1 className="h2 mt-3 lg:!text-6xl">Spaces where young people can actually <span className="grad">breathe, grow and belong.</span></h1></div>
           <p className="text-lg leading-relaxed text-ink-500 lg:col-span-4">Six programmes, one promise: every child, woman and young person is heard, protected, mentored, educated and supported to grow.</p>
         </Reveal>
         <Stagger className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-5" gap={0.08}>
@@ -108,7 +108,7 @@ export function Programs() {
                   </div>
                   <div className="relative mt-6 flex items-end justify-between gap-3">
                     <ul className="flex flex-wrap gap-2">{tags.map(x => <li key={x} className={`rounded-full px-3 py-1 text-[11px] font-semibold ${dark ? 'bg-white/15 text-white' : 'bg-ink-100 text-ink-500'}`}>{x}</li>)}</ul>
-                    <a href="#contact" aria-label={`Learn more about ${t}`} className={`grid h-10 w-10 shrink-0 place-items-center rounded-full transition group-hover:rotate-45 ${dark ? 'bg-white text-brand-600' : 'bg-ink text-white group-hover:bg-brand-500'}`}><Icon n="arrow_upward" c="!text-[20px]" /></a>
+                    <a href="/contact" aria-label={`Learn more about ${t}`} className={`grid h-10 w-10 shrink-0 place-items-center rounded-full transition group-hover:rotate-45 ${dark ? 'bg-white text-brand-600' : 'bg-ink text-white group-hover:bg-brand-500'}`}><Icon n="arrow_upward" c="!text-[20px]" /></a>
                   </div>
                 </article>
               </Item>)
@@ -140,7 +140,7 @@ export function Gallery() {
       <div className="wrap">
         <Reveal className="mb-10 grid items-end gap-6 lg:grid-cols-12">
           <div className="lg:col-span-8"><span className="eyebrow">Gallery</span>
-            <h2 className="h2 mt-3 lg:!text-6xl">Moments from the <span className="grad">work we do.</span></h2></div>
+            <h1 className="h2 mt-3 lg:!text-6xl">Moments from the <span className="grad">work we do.</span></h1></div>
           <p className="text-lg leading-relaxed text-ink-500 lg:col-span-4">A look at our outreach programmes: the girls, the classrooms and the communities we show up for.</p>
         </Reveal>
         <div className="-mx-5 mb-8 flex gap-2 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0 [&::-webkit-scrollbar]:hidden" role="tablist" aria-label="Gallery categories">
@@ -218,7 +218,7 @@ export function About() {
       <div className="wrap grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
         <Reveal className="lg:col-span-6">
           <span className="eyebrow">About us</span>
-          <h2 className="h2 mt-3 lg:!text-6xl">Our <span className="grad">story</span></h2>
+          <h1 className="h2 mt-3 lg:!text-6xl">Our <span className="grad">story</span></h1>
           <p className="mt-6 text-xl font-semibold leading-snug text-ink md:text-2xl">“Our founder grew up believing mentorship was a privilege, not something every young person could count on. NAKAJAH exists so that stops being true.”</p>
           <p className="mt-5 leading-relaxed text-ink-500">What began as a handful of after-school conversations has grown into a movement of mentors, educators and advocates working together so that no child grows up guessing.</p>
           <div className="mt-7 grid grid-cols-3 gap-3">
@@ -287,7 +287,7 @@ export function Values() {
       <div className="wrap relative grid gap-12 lg:grid-cols-12">
         <Reveal className="lg:col-span-5">
           <span className="eyebrow">The NAKAJAH way</span>
-          <h2 className="h2 mt-3">Values that <span className="grad">grow with you.</span></h2>
+          <h1 className="h2 mt-3">Values that <span className="grad">grow with you.</span></h1>
           <p className="mt-4 text-ink-500">NAKAJAH is an acronym we live by. Each letter is a promise we make to every child, girl and young person who walks through our doors.</p>
           <div className="mt-7 flex flex-wrap gap-2" role="tablist" aria-label="Values">
             {VALUES.map(([l], i) => <button key={i} role="tab" aria-selected={sel === i} onClick={() => setSel(i)} className={`h-12 w-12 rounded-2xl text-lg font-extrabold transition ${sel === i ? 'bg-brand-500 text-white shadow-pink -translate-y-1' : 'bg-white text-brand-500 ring-1 ring-brand-100 hover:ring-brand-300'}`}>{l}</button>)}
@@ -327,7 +327,7 @@ export function Founder() {
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-7">
             <span className="eyebrow">Meet the founder</span>
-            <h2 className="mt-3 text-3xl font-extrabold tracking-tight md:text-4xl">Dr. Lilian Odinakachi <span className="grad">Onyeizu, PhD</span></h2>
+            <h1 className="mt-3 text-3xl font-extrabold tracking-tight md:text-4xl">Dr. Lilian Odinakachi <span className="grad">Onyeizu, PhD</span></h1>
             <p className="mt-2 text-xs font-bold uppercase tracking-wider text-sky-500">Gender & Development Consultant · Author · Mentor</p>
             <p className="mt-5 leading-relaxed text-ink-500">She leads NAKAJAH Care Foundation from a deeply held conviction that no child, woman, or young person should have their future limited by a lack of knowledge, guidance, protection, or opportunity.</p>
             <p className="mt-3 leading-relaxed text-ink-500">Driven by the belief that the right support, safe spaces and meaningful mentorship can change the direction of a life, she founded NAKAJAH to help people discover their worth, find their voice, make informed decisions and become active participants in transforming their own lives and communities.</p>
@@ -355,7 +355,7 @@ export function Book() {
             <p className="mt-4 max-w-2xl leading-relaxed text-white/75">A Girl’s Guide to Identity, Self-Leadership, Healthy Choices, Relationships, and Purpose. A reflective book that encourages readers to embrace self-awareness, develop self-leadership, and make intentional choices towards personal growth and well-being.</p>
             <p className="mt-2 text-sm text-white/50">By Lilian Odinakachi Onyeizu · For girls, by a mentor who gets it.</p>
             <div className="mt-5 flex flex-wrap gap-2">{['Identity', 'Self-Leadership', 'Healthy Choices', 'Relationships', 'Purpose'].map(t => <span key={t} className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold ring-1 ring-white/15">{t}</span>)}</div>
-            <Tap href="#contact" className="btn btn-pink mt-7">Enquire about the book <Icon n="arrow_forward" c="!text-[20px]" /></Tap>
+            <Tap href="/contact" className="btn btn-pink mt-7">Enquire about the book <Icon n="arrow_forward" c="!text-[20px]" /></Tap>
           </div>
         </div></Reveal>
       </div>
@@ -373,7 +373,7 @@ export function Involved() {
           <p className="text-lg text-ink-500 lg:col-span-4">Every hour, every gift and every partnership means one more young person who does not have to guess.</p></Reveal>
         <Stagger className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
           {WAYS.map(([ic, t, d, tone], i) => (
-            <Item key={t}><a href="#contact" className={`group flex h-full min-h-[16rem] flex-col justify-between rounded-3xl p-6 ring-1 ring-transparent transition duration-300 hover:-translate-y-1 hover:shadow-soft ${WAY_BG[tone]}`}>
+            <Item key={t}><a href="/contact" className={`group flex h-full min-h-[16rem] flex-col justify-between rounded-3xl p-6 ring-1 ring-transparent transition duration-300 hover:-translate-y-1 hover:shadow-soft ${WAY_BG[tone]}`}>
               <div><span className="grid h-12 w-12 place-items-center rounded-2xl bg-white shadow-sm"><Icon n={ic} c={TONES[tone][1]} /></span>
                 <h3 className="mt-5 text-lg font-extrabold leading-snug">{t}</h3><p className="mt-2 text-sm leading-relaxed text-ink-500">{d}</p></div>
               <span className="mt-6 inline-flex items-center justify-between text-sm font-bold text-ink">Get started<span className="grid h-9 w-9 place-items-center rounded-full bg-ink text-white transition group-hover:bg-brand-500 group-hover:rotate-45"><Icon n="arrow_upward" c="!text-[18px]" /></span></span>
@@ -393,7 +393,7 @@ export function Faq() {
           <span className="eyebrow">Questions</span>
           <h2 className="h2 mt-3">Good to <span className="grad">know</span></h2>
           <p className="mt-4 text-ink-500">Straight answers about how we work and how we keep young people safe.</p>
-          <div className="mt-6 rounded-2xl bg-white p-5 shadow-soft ring-1 ring-brand-100"><b className="text-sm">Still have a question?</b><p className="mt-1 text-sm text-ink-500">Ask our AI assistant (bottom right) or send us a message.</p><a href="#contact" className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-brand-500">Contact us <Icon n="arrow_forward" c="!text-[18px]" /></a></div>
+          <div className="mt-6 rounded-2xl bg-white p-5 shadow-soft ring-1 ring-brand-100"><b className="text-sm">Still have a question?</b><p className="mt-1 text-sm text-ink-500">Ask our AI assistant (bottom right) or send us a message.</p><a href="/contact" className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-brand-500">Contact us <Icon n="arrow_forward" c="!text-[18px]" /></a></div>
         </Reveal>
         <div className="space-y-3 lg:col-span-8">
           {FAQ.map(([q, a], i) => (
@@ -414,7 +414,7 @@ export const Cta = () => (
       <div className="dots absolute inset-0 opacity-20" />
       <motion.div animate={{ scale: [1, 1.2, 1] }} transition={{ duration: 9, repeat: Infinity }} className="absolute -right-16 -top-16 h-72 w-72 rounded-full bg-white/15 blur-2xl" />
       <h2 className="relative max-w-2xl text-3xl font-extrabold leading-tight tracking-tight md:text-5xl">Together, we can create safer spaces, stronger children, and a brighter future.</h2>
-      <div className="relative flex w-full flex-col gap-3 sm:w-auto sm:flex-row"><Tap href="#contact" className="btn btn-white">Partner with us <Icon n="arrow_forward" c="!text-[20px]" /></Tap><Tap href="#programs" className="btn btn-line">See our work</Tap></div>
+      <div className="relative flex w-full flex-col gap-3 sm:w-auto sm:flex-row"><Tap href="/contact" className="btn btn-white">Partner with us <Icon n="arrow_forward" c="!text-[20px]" /></Tap><Tap href="/programs" className="btn btn-line">See our work</Tap></div>
     </div></Reveal>
   </section>)
 
@@ -440,7 +440,7 @@ export function Contact() {
         <div className="absolute -left-24 -top-24 h-80 w-80 rounded-full bg-brand-500/25 blur-3xl" />
         <Reveal className="relative lg:col-span-5">
           <span className="eyebrow !text-brand-300">Contact</span>
-          <h2 className="h2 mt-3 !text-white">Let’s build <span className="grad">safe spaces together</span></h2>
+          <h1 className="h2 mt-3 !text-white">Let’s build <span className="grad">safe spaces together</span></h1>
           <p className="mt-4 text-white/70">Whether you want to partner, volunteer, sponsor a child or get support, we’d love to hear from you. You’ll get an instant confirmation, and a team member follows up within 24 hours.</p>
           <ul className="mt-7 space-y-4">
             {[['mail', 'Email', 'hello@nakajahcare.org'], ['location_on', 'Based in', 'Nigeria · Working across communities in Africa'], ['schedule', 'Response time', 'Within 24 hours']].map(([ic, a, b]) => (

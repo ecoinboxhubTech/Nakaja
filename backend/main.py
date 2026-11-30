@@ -251,8 +251,10 @@ async def serve(request: Request, full_path: str):
     p = (DIST / rel).resolve()
     if not p.is_relative_to(DIST):
         return Response(status_code=403)
+    if p.is_dir() and (p / "index.html").is_file():  # pre-rendered pages: /about -> about/index.html
+        p = p / "index.html"
     if not p.is_file():
-        # Real 404 for unknown URLs (a 200 "soft 404" on every path hurts SEO). Only the homepage is the app.
+        # Real 404 for unknown URLs (a 200 "soft 404" on every path hurts SEO). Only pre-rendered pages exist.
         return Response(NOT_FOUND, status_code=404, headers={**SEC, "X-Robots-Tag": "noindex"},
                         media_type="text/html; charset=utf-8")
     data = p.read_bytes()

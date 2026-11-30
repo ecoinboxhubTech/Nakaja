@@ -1,4 +1,15 @@
-export const NAV = [['home', 'Home'], ['about', 'About'], ['programs', 'What We Do'], ['gallery', 'Gallery'], ['values', 'Our Values'], ['founder', 'Founder'], ['contact', 'Contact']]
+export const NAV = [['/', 'Home'], ['/about', 'About'], ['/programs', 'What We Do'], ['/gallery', 'Gallery'], ['/values', 'Our Values'], ['/founder', 'Founder'], ['/contact', 'Contact']]
+
+/** Per-page <title> and meta description (used client-side and by scripts/prerender.mjs). */
+export const PAGES = {
+  '/': ['Nakajah Care Foundation | Child Protection in Nigeria', 'Nakajah Care Foundation creates safe spaces where children, women and young people are heard, protected and mentored. Volunteer, partner or get support.'],
+  '/about': ['About Us | Nakajah Care Foundation', 'Our mission, vision and journey: how Nakajah Care Foundation protects, mentors and empowers children, women and young people across Nigeria and Africa.'],
+  '/programs': ['What We Do | Nakajah Care Foundation', 'Mentorship, SRHR and life skills, education and scholarships, GBV prevention and child protection: the six Nakajah Care Foundation programmes.'],
+  '/gallery': ['Gallery | Nakajah Care Foundation', 'Photos from Nakajah Care Foundation outreaches: school visits, menstrual hygiene drives, Christmas celebrations and feeding the street.'],
+  '/values': ['Our Values | Nakajah Care Foundation', 'The NAKAJAH values: nurture identity, aspire with purpose, keep safe, acquire skills and more, the principles behind everything we do.'],
+  '/founder': ['Our Founder | Nakajah Care Foundation', 'Meet Dr. Lilian Odinakachi Onyeizu, PhD, founder of Nakajah Care Foundation and author of "I Know Me. I Lead Me. I Choose Well."'],
+  '/contact': ['Contact Us | Nakajah Care Foundation', 'Partner, volunteer, sponsor a child or get confidential support. Contact Nakajah Care Foundation; we respond within 24 hours.'],
+}
 
 export const PROGRAMS = [
   ['Mentorship & personal development', 'favorite', 'brand', 'One-to-one guidance and group mentorship that builds confidence, identity and life direction.', ['Monthly mentor circles', 'Goal-setting', 'Confidence workshops']],
