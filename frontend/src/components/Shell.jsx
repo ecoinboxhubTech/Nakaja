@@ -15,7 +15,7 @@ export const Mark = ({ size = 40 }) => (
   </svg>)
 
 export const Logo = ({ light }) => (
-  <a href="#home" className="flex items-center gap-2.5" aria-label="Nakajah Care Foundation – home">
+  <a href="/" className="flex items-center gap-2.5" aria-label="Nakajah Care Foundation – home">
     <Mark />
     <span className="leading-none">
       <span className="block text-[22px] font-extrabold tracking-tight text-brand-500">NAKAJAH</span>
@@ -60,14 +60,14 @@ export function Header({ active, onSupport }) {
         <Logo />
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
           {NAV.map(([k, l]) => (
-            <a key={k} href={`#${k}`} className={`relative rounded-full px-4 py-2 text-sm font-semibold transition-colors ${active === k ? 'text-brand-600' : 'text-ink-500 hover:text-ink'}`}>
+            <a key={k} href={k} className={`relative rounded-full px-4 py-2 text-sm font-semibold transition-colors ${active === k ? 'text-brand-600' : 'text-ink-500 hover:text-ink'}`}>
               {active === k && <motion.span layoutId="nav-pill" className="absolute inset-0 rounded-full bg-brand-50" transition={{ type: 'spring', stiffness: 380, damping: 32 }} />}
               <span className="relative">{l}</span>
             </a>))}
         </nav>
         <div className="flex items-center gap-2">
           <button onClick={onSupport} className="btn btn-soft hidden !px-5 !py-2.5 md:inline-flex"><Icon n="support_agent" c="!text-[18px] text-brand-500" />Get support</button>
-          <Tap href="#contact" className="btn btn-pink hidden !px-5 !py-2.5 md:inline-flex">Partner with us</Tap>
+          <Tap href="/contact" className="btn btn-pink hidden !px-5 !py-2.5 md:inline-flex">Partner with us</Tap>
           <button className="grid h-11 w-11 place-items-center rounded-full bg-ink text-white transition active:scale-90 lg:hidden" aria-label="Open menu" aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen(true)}>
             <span className="flex w-5 flex-col gap-[5px]"><i className="block h-0.5 rounded bg-white" /><i className="block h-0.5 w-3/4 self-end rounded bg-white" /></span>
           </button>
@@ -87,7 +87,7 @@ export function Header({ active, onSupport }) {
           </div>
           <nav className="relative flex-1 px-5 pt-4" aria-label="Mobile">
             {NAV.map(([k, l], i) => (
-              <motion.a key={k} href={`#${k}`} onClick={() => setOpen(false)} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.22 + i * 0.06, duration: 0.5, ease }}
+              <motion.a key={k} href={k} onClick={() => setOpen(false)} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.22 + i * 0.06, duration: 0.5, ease }}
                 className="group flex items-center justify-between border-b border-ink-200/70 py-4">
                 <span className="flex items-baseline gap-4"><span className="text-xs font-extrabold text-brand-400">0{i + 1}</span>
                   <span className={`text-[28px] font-extrabold leading-none tracking-tight ${active === k ? 'text-brand-500' : 'text-ink'}`}>{l}</span></span>
@@ -95,7 +95,7 @@ export function Header({ active, onSupport }) {
               </motion.a>))}
           </nav>
           <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6, duration: 0.5, ease }} className="relative space-y-3 px-5 pb-8 pt-6">
-            <a href="#contact" onClick={() => setOpen(false)} className="btn btn-pink w-full !py-4 text-base">Partner with us <Icon n="arrow_forward" c="!text-[20px]" /></a>
+            <a href="/contact" onClick={() => setOpen(false)} className="btn btn-pink w-full !py-4 text-base">Partner with us <Icon n="arrow_forward" c="!text-[20px]" /></a>
             <button onClick={() => { setOpen(false); onSupport() }} className="btn btn-soft w-full !py-4 text-base"><Icon n="support_agent" c="!text-[20px] text-brand-500" />Get support</button>
             <a href="mailto:hello@nakajahcare.org" className="flex items-center justify-center gap-2 pt-2 text-sm font-semibold text-ink-500"><Icon n="mail" c="!text-[18px] text-brand-400" />hello@nakajahcare.org</a>
           </motion.div>
@@ -115,18 +115,18 @@ export const Footer = () => (
           <li className="flex items-center gap-2"><Icon n="mail" c="!text-[18px] text-brand-300" />hello@nakajahcare.org</li>
           <li className="flex items-center gap-2"><Icon n="location_on" c="!text-[18px] text-brand-300" />Nigeria · Working across communities in Africa</li>
         </ul>
-        <div className="mt-5 flex gap-2">{['Fb', 'Ig', 'X', 'In'].map(s => <a key={s} href="#contact" aria-label={s} className="grid h-9 w-9 place-items-center rounded-full bg-white/10 text-xs font-bold transition hover:bg-brand-500">{s}</a>)}</div>
+        <div className="mt-5 flex gap-2">{['Fb', 'Ig', 'X', 'In'].map(s => <a key={s} href="/contact" aria-label={s} className="grid h-9 w-9 place-items-center rounded-full bg-white/10 text-xs font-bold transition hover:bg-brand-500">{s}</a>)}</div>
       </div>
       <div className="md:col-span-3"><h4 className="mb-4 text-sm font-bold uppercase tracking-wider text-white/50">Explore</h4>
-        <ul className="space-y-2.5 text-sm">{NAV.map(([k, l]) => <li key={k}><a href={`#${k}`} className="text-white/80 transition hover:text-brand-300">{l}</a></li>)}</ul></div>
+        <ul className="space-y-2.5 text-sm">{NAV.map(([k, l]) => <li key={k}><a href={k} className="text-white/80 transition hover:text-brand-300">{l}</a></li>)}</ul></div>
       <div className="md:col-span-4"><h4 className="mb-4 text-sm font-bold uppercase tracking-wider text-white/50">Our promise</h4>
         <p className="text-sm leading-relaxed text-white/70">Every child, every woman and every young person deserves a safe space. We treat safeguarding as the foundation of everything we do.</p>
-        <a href="#faq" className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-300 hover:text-brand-200">Read our safeguarding FAQ <Icon n="arrow_forward" c="!text-[18px]" /></a></div>
+        <a href="/contact#faq" className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-300 hover:text-brand-200">Read our safeguarding FAQ <Icon n="arrow_forward" c="!text-[18px]" /></a></div>
     </div>
     <div className="relative border-t border-white/10 py-5">
       <div className="wrap flex flex-col items-center justify-between gap-2 text-xs text-white/50 sm:flex-row">
         <span>© {new Date().getFullYear()} NAKAJAH Care Foundation. All rights reserved. Built with care for young people.</span>
-        <span className="flex gap-4"><a href="#contact" className="hover:text-white">Privacy</a><a href="#contact" className="hover:text-white">Safety Policy</a><a href="#faq" className="hover:text-white">Child Protection Statement</a></span>
+        <span className="flex gap-4"><a href="/contact" className="hover:text-white">Privacy</a><a href="/contact" className="hover:text-white">Safety Policy</a><a href="/contact#faq" className="hover:text-white">Child Protection Statement</a></span>
       </div>
     </div>
   </footer>)
@@ -145,7 +145,7 @@ export function Support({ open, setOpen }) {
           <div className="mt-5 rounded-2xl bg-sun-100 p-4 text-sm"><b className="text-ink">In immediate danger?</b> Contact local emergency services first — <b>112</b> in Nigeria.</div>
           <div className="mt-4 grid gap-2.5">
             <a href="mailto:hello@nakajahcare.org?subject=I%20need%20support" className="btn btn-pink"><Icon n="mail" c="!text-[18px]" />Email our support team</a>
-            <a href="#contact" onClick={() => setOpen(false)} className="btn btn-soft">Send a confidential message</a>
+            <a href="/contact" onClick={() => setOpen(false)} className="btn btn-soft">Send a confidential message</a>
           </div>
           <p className="mt-4 text-center text-xs text-ink-400">We respond within 24 hours. Your privacy is respected.</p>
         </motion.div>

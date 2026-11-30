@@ -1,5 +1,7 @@
 import { renderToString } from 'react-dom/server'
-import App from './App.jsx'
+import App, { PATHS } from './App.jsx'
+import { PAGES } from './data.js'
 
-/** Used by scripts/prerender.mjs to bake the real page HTML into dist/index.html at build time. */
-export const render = () => renderToString(<App />)
+/** Used by scripts/prerender.mjs to bake each page's real HTML into dist/ at build time. */
+export const render = url => renderToString(<App url={url} />)
+export { PATHS, PAGES }
