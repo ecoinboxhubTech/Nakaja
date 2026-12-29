@@ -9,8 +9,8 @@ import httpx
 
 from safety import esc
 
-STAFF = os.getenv("STAFF_EMAIL") or "hello@nakajahcare.org"
-FROM = os.getenv("MAIL_FROM") or "NAKAJAH Care Foundation <hello@nakajahcare.org>"
+STAFF = os.getenv("STAFF_EMAIL") or "info@nakajafoundation.org"
+FROM = os.getenv("MAIL_FROM") or "NAKAJAH Care Foundation <info@nakajafoundation.org>"
 OUTBOX = Path(__file__).parent / "outbox.log"
 
 

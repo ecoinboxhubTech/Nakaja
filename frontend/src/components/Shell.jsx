@@ -97,7 +97,7 @@ export function Header({ active, onSupport }) {
           <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6, duration: 0.5, ease }} className="relative space-y-3 px-5 pb-8 pt-6">
             <a href="/contact" onClick={() => setOpen(false)} className="btn btn-pink w-full !py-4 text-base">Partner with us <Icon n="arrow_forward" c="!text-[20px]" /></a>
             <button onClick={() => { setOpen(false); onSupport() }} className="btn btn-soft w-full !py-4 text-base"><Icon n="support_agent" c="!text-[20px] text-brand-500" />Get support</button>
-            <a href="mailto:hello@nakajahcare.org" className="flex items-center justify-center gap-2 pt-2 text-sm font-semibold text-ink-500"><Icon n="mail" c="!text-[18px] text-brand-400" />hello@nakajahcare.org</a>
+            <a href="mailto:info@nakajafoundation.org" className="flex items-center justify-center gap-2 pt-2 text-sm font-semibold text-ink-500"><Icon n="mail" c="!text-[18px] text-brand-400" />info@nakajafoundation.org</a>
           </motion.div>
         </motion.div>)}
     </AnimatePresence>
@@ -112,7 +112,7 @@ export const Footer = () => (
         <div className="inline-block rounded-2xl bg-white px-4 py-3"><Logo /></div>
         <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/70">Creating safe and nurturing spaces where children, women and young people are heard, protected, mentored and supported to grow. Hope. Accessible. Future-positive.</p>
         <ul className="mt-5 space-y-2 text-sm text-white/80">
-          <li className="flex items-center gap-2"><Icon n="mail" c="!text-[18px] text-brand-300" />hello@nakajahcare.org</li>
+          <li className="flex items-center gap-2"><Icon n="mail" c="!text-[18px] text-brand-300" />info@nakajafoundation.org</li>
           <li className="flex items-center gap-2"><Icon n="location_on" c="!text-[18px] text-brand-300" />Nigeria · Working across communities in Africa</li>
         </ul>
         <div className="mt-5 flex gap-2">{['Fb', 'Ig', 'X', 'In'].map(s => <a key={s} href="/contact" aria-label={s} className="grid h-9 w-9 place-items-center rounded-full bg-white/10 text-xs font-bold transition hover:bg-brand-500">{s}</a>)}</div>
@@ -144,7 +144,7 @@ export function Support({ open, setOpen }) {
           <p className="mt-2 text-sm leading-relaxed text-ink-500">Whether you are a young person, a parent or a teacher, you can reach out safely and confidentially.</p>
           <div className="mt-5 rounded-2xl bg-sun-100 p-4 text-sm"><b className="text-ink">In immediate danger?</b> Contact local emergency services first — <b>112</b> in Nigeria.</div>
           <div className="mt-4 grid gap-2.5">
-            <a href="mailto:hello@nakajahcare.org?subject=I%20need%20support" className="btn btn-pink"><Icon n="mail" c="!text-[18px]" />Email our support team</a>
+            <a href="mailto:info@nakajafoundation.org?subject=I%20need%20support" className="btn btn-pink"><Icon n="mail" c="!text-[18px]" />Email our support team</a>
             <a href="/contact" onClick={() => setOpen(false)} className="btn btn-soft">Send a confidential message</a>
           </div>
           <p className="mt-4 text-center text-xs text-ink-400">We respond within 24 hours. Your privacy is respected.</p>
