@@ -85,7 +85,7 @@ The name doubles as an acronym for the organisation's seven values:
 - **Sponsor a girl's education**: covers school materials, tuition support and mentorship for a year.
 - **Invite NAKAJAH to your school**: SRHR, life-skills and child-protection sessions for students.
 
-**Contact:** hello@nakajahcare.org (replies within 24 hours). In an emergency, contact local emergency services first (**112 in Nigeria**).
+**Contact:** info@nakajafoundation.org (replies within 24 hours). In an emergency, contact local emergency services first (**112 in Nigeria**).
 
 ---
 
@@ -259,8 +259,8 @@ All backend settings live in `backend/.env` (copy from `backend/.env.example`). 
 | `GROQ_API_KEY` | For AI | API key from <https://console.groq.com/keys>. Without it the chat uses simple built-in answers and no AI drafts are produced. |
 | `GROQ_MODEL` | No | Any Groq chat model. Default: `openai/gpt-oss-120b`. |
 | `RESEND_API_KEY` | For real email | API key from <https://resend.com>. Verify your sending domain first. Without it, emails are written to `backend/outbox.log` instead of being sent. |
-| `MAIL_FROM` | No | The "From" header, e.g. `NAKAJAH Care Foundation <hello@nakajahcare.org>`. |
-| `STAFF_EMAIL` | No | Where staff notifications and AI drafts are delivered. Default: `hello@nakajahcare.org`. |
+| `MAIL_FROM` | No | The "From" header, e.g. `NAKAJAH Care Foundation <info@nakajafoundation.org>`. |
+| `STAFF_EMAIL` | No | Where staff notifications and AI drafts are delivered. Default: `info@nakajafoundation.org`. |
 | `AUTO_REPLY` | No | `draft` (default, recommended): AI writes a suggested reply and staff approve it. `auto`: AI replies directly to routine emails. Safeguarding concerns are **never** auto-answered. |
 | `INBOUND_SECRET` | For inbound email | Shared secret protecting the inbound-email webhook. If empty, the webhook is disabled. |
 | `PORT` | No | Server port. Default: `8787`. |

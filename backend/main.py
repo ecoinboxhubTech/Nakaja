@@ -123,7 +123,7 @@ async def chat_confirm(request: Request):
         return JSONResponse({"error": "That message was already sent."}, status_code=409)
     except Exception as e:
         print("chat confirm error:", e)
-        return JSONResponse({"error": "We could not send your message right now. Please try again, or reach us at hello@nakajahcare.org."}, status_code=502)
+        return JSONResponse({"error": "We could not send your message right now. Please try again, or reach us at info@nakajafoundation.org."}, status_code=502)
     return {"ok": True, "urgent": r["risky"]}
 
 
@@ -187,7 +187,7 @@ async def contact(request: Request):
         return {"ok": True, "urgent": r["risky"]}
     except Exception as e:
         print("contact error:", e)
-        return JSONResponse({"error": "We could not send your message right now. Please try again, or reach us at hello@nakajahcare.org."}, status_code=502)
+        return JSONResponse({"error": "We could not send your message right now. Please try again, or reach us at info@nakajafoundation.org."}, status_code=502)
 
 
 # ── POST /api/inbound-email (provider webhook → AI draft/reply) ───────────

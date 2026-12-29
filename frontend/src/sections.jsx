@@ -50,7 +50,7 @@ export function Hero({ onSupport }) {
         <motion.div style={{ y }} className="lg:col-span-5" initial={{ opacity: 0, scale: 0.94, y: 40 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ delay: 0.3, duration: 1, ease }}>
           <div className="relative mx-auto max-w-[26rem] pb-6 pl-6 pr-4 pt-6">
             <div className="absolute inset-0 -rotate-3 rounded-[2.8rem] bg-gradient-to-br from-brand-400 to-sky-400 opacity-80" />
-            <img src="/img/founder.jpg" alt="Dr. Lilian Odinakachi Onyeizu, founder of NAKAJAH Care Foundation" width="462" height="361" fetchpriority="high" decoding="async" className="relative aspect-[4/4.7] w-full rounded-[2.4rem] object-cover object-top shadow-soft ring-4 ring-white" />
+            <img src="/img/founder.jpg" alt="Dr. Lilian Odinakachi Onyeizu, founder of NAKAJAH Care Foundation" width="900" height="1258" fetchpriority="high" decoding="async" className="relative aspect-[4/4.7] w-full rounded-[2.4rem] object-cover object-top shadow-soft ring-4 ring-white" />
             <motion.div animate={{ y: [0, -10, 0] }} transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }} className="absolute -left-2 bottom-24 w-28 rounded-full shadow-[0_20px_50px_-12px_rgba(236,28,140,.55)] ring-4 ring-white sm:-left-8 sm:w-32"><Badge className="w-full" /></motion.div>
             <motion.div animate={{ y: [0, 8, 0] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }} className="absolute -top-1 right-0 w-20 rotate-6 overflow-hidden rounded-xl shadow-soft ring-2 ring-white sm:-right-4 sm:w-24"><img src="/img/book.jpg" alt="" width="238" height="312" className="w-full" /></motion.div>
             <div className="absolute inset-x-10 bottom-0 flex items-center gap-3 rounded-2xl bg-white/90 p-3 shadow-soft backdrop-blur sm:inset-x-14">
@@ -61,6 +61,10 @@ export function Hero({ onSupport }) {
               <Icon n="diversity_1" c="text-brand-300" /><span className="text-sm font-bold leading-tight">Mentorship<span className="block text-xs font-medium text-white/60">Guidance that lasts</span></span>
             </motion.div>
           </div>
+          <p className="mx-auto mt-4 max-w-[26rem] text-center">
+            <span className="block text-base font-extrabold text-ink">Dr. Lilian Odinakachi Onyeizu, PhD</span>
+            <span className="block text-xs font-bold uppercase tracking-wider text-brand-500">Founder, NAKAJAH Care Foundation</span>
+          </p>
         </motion.div>
       </div>
     </section>)
@@ -320,7 +324,7 @@ export function Founder() {
           <Reveal className="lg:col-span-5">
             <div className="relative mx-auto max-w-sm">
               <div className="absolute -inset-3 rotate-3 rounded-[2rem] bg-gradient-to-br from-brand-300 to-sky-400 opacity-70" />
-              <img src="/img/founder.jpg" alt="Dr. Lilian Odinakachi Onyeizu, founder of NAKAJAH Care Foundation" width="462" height="361" loading="lazy" decoding="async" className="relative aspect-[4/4.4] w-full rounded-[1.8rem] object-cover object-top shadow-soft" />
+              <img src="/img/founder.jpg" alt="Dr. Lilian Odinakachi Onyeizu, founder of NAKAJAH Care Foundation" width="900" height="1258" loading="lazy" decoding="async" className="relative aspect-[4/4.4] w-full rounded-[1.8rem] object-cover object-top shadow-soft" />
               <div className="absolute inset-x-4 bottom-4 flex items-center gap-3 rounded-2xl bg-white/90 p-3 shadow-soft backdrop-blur"><span className="grid h-11 w-11 place-items-center rounded-full bg-brand-500 text-xs font-extrabold text-white">PhD</span><span className="text-sm"><b>10+ Years</b><span className="block text-xs text-ink-500">Gender & Development across Africa</span></span></div>
               <span className="absolute -right-3 -top-3 rotate-6 rounded-xl bg-sun-400 px-3 py-1.5 text-[10px] font-extrabold uppercase leading-tight tracking-wider text-ink shadow-soft">Founder<br />Voice</span>
             </div>
@@ -328,10 +332,14 @@ export function Founder() {
           <Reveal delay={0.1} className="lg:col-span-7">
             <span className="eyebrow">Meet the founder</span>
             <h1 className="mt-3 text-3xl font-extrabold tracking-tight md:text-4xl">Dr. Lilian Odinakachi <span className="grad">Onyeizu, PhD</span></h1>
-            <p className="mt-2 text-xs font-bold uppercase tracking-wider text-sky-500">Gender & Development Consultant · Author · Mentor</p>
-            <p className="mt-5 leading-relaxed text-ink-500">She leads NAKAJAH Care Foundation from a deeply held conviction that no child, woman, or young person should have their future limited by a lack of knowledge, guidance, protection, or opportunity.</p>
+            <p className="mt-2 text-xs font-bold uppercase tracking-wider text-sky-500">Gender & Development Advocate · Author · Mentor</p>
+            <p className="mt-5 leading-relaxed text-ink-500">Dr. Lilian Odinakachi Onyeizu is a gender and development advocate with over a decade of experience across Nigeria and Africa. A mentor, researcher, community engagement professional and passionate public speaker, she is committed to creating spaces where women, girls and young people can learn, grow, find their voices and realise their potential.</p>
+            <div className="mt-4 flex flex-wrap gap-2">{['Advocate', 'Mentor', 'Researcher', 'Community Engagement', 'Public Speaker'].map(t => <span key={t} className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink-700 ring-1 ring-brand-100">{t}</span>)}</div>
+            <p className="mt-4 leading-relaxed text-ink-500">With a background in Gender and Development Studies and Social Work, Dr. Lilian brings together research, advocacy, mentorship and community experience in her work with individuals and communities.</p>
+            <p className="mt-3 leading-relaxed text-ink-500">She leads NAKAJAH Care Foundation from a deeply held conviction that no child, woman, or young person should have their future limited by a lack of knowledge, guidance, protection, or opportunity.</p>
             <p className="mt-3 leading-relaxed text-ink-500">Driven by the belief that the right support, safe spaces and meaningful mentorship can change the direction of a life, she founded NAKAJAH to help people discover their worth, find their voice, make informed decisions and become active participants in transforming their own lives and communities.</p>
             <blockquote className="mt-6 flex gap-3 rounded-2xl bg-white p-5 ring-1 ring-brand-100"><Icon n="format_quote" c="text-brand-400" /><p className="text-sm font-medium italic leading-relaxed text-ink-700">For Dr. Lilian, NAKAJAH is more than an organisation; it is a commitment to making hope accessible and ensuring that every individual has the opportunity to thrive.</p></blockquote>
+            <p className="mt-6 leading-relaxed text-ink-500">Dr. Lilian is the author of <b className="text-ink">I KNOW ME. I LEAD ME. I CHOOSE WELL.</b>, a reflective book that encourages readers to embrace self-awareness, develop self-leadership and make intentional choices towards personal growth and self-actualisation.</p>
             <div className="mt-6 grid grid-cols-3 gap-3">
               {[['school', 'PhD', 'Gender & Dev.'], ['menu_book', 'Author', 'I Know Me…'], ['diversity_1', 'Mentor', '1000+ youths']].map(([ic, a, b]) => <div key={a} className="rounded-2xl bg-white p-3 text-center ring-1 ring-ink-200"><Icon n={ic} c="text-brand-500" /><div className="text-sm font-extrabold">{a}</div><div className="text-[11px] text-ink-500">{b}</div></div>)}
             </div>
@@ -443,7 +451,7 @@ export function Contact() {
           <h1 className="h2 mt-3 !text-white">Let’s build <span className="grad">safe spaces together</span></h1>
           <p className="mt-4 text-white/70">Whether you want to partner, volunteer, sponsor a child or get support, we’d love to hear from you. You’ll get an instant confirmation, and a team member follows up within 24 hours.</p>
           <ul className="mt-7 space-y-4">
-            {[['mail', 'Email', 'hello@nakajahcare.org'], ['location_on', 'Based in', 'Nigeria · Working across communities in Africa'], ['schedule', 'Response time', 'Within 24 hours']].map(([ic, a, b]) => (
+            {[['mail', 'Email', 'info@nakajafoundation.org'], ['location_on', 'Based in', 'Nigeria · Working across communities in Africa'], ['schedule', 'Response time', 'Within 24 hours']].map(([ic, a, b]) => (
               <li key={a} className="flex items-center gap-4"><span className="grid h-12 w-12 place-items-center rounded-2xl bg-white/10 text-brand-300"><Icon n={ic} /></span><span className="text-sm"><b className="block text-[11px] uppercase tracking-wider text-white/50">{a}</b>{b}</span></li>))}
           </ul>
         </Reveal>
@@ -461,7 +469,7 @@ export function Contact() {
             <AnimatePresence>
               {state === 'sent' && <motion.p initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="mt-3 flex items-center justify-center gap-1.5 text-center text-sm font-semibold text-mint-500"><Icon n="check_circle" c="!text-[18px]" />Thank you! Check your inbox for a confirmation.</motion.p>}
               {state === 'urgent' && <motion.p initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="mt-3 rounded-xl bg-sun-100 p-3 text-center text-sm">Thank you for telling us. A team member will contact you personally. <b>If you are in immediate danger, call 112 now.</b></motion.p>}
-              {state === 'error' && <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="mt-3 text-center text-sm text-ink-500">Sorry, we couldn’t send your message right now. Please try again, or reach us at hello@nakajahcare.org.</motion.p>}
+              {state === 'error' && <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="mt-3 text-center text-sm text-ink-500">Sorry, we couldn’t send your message right now. Please try again, or reach us at info@nakajafoundation.org.</motion.p>}
             </AnimatePresence>
             <p className="mt-3 text-center text-[11px] text-ink-400">We respect your privacy. No spam. Youth-safe, always.</p>
           </form>
